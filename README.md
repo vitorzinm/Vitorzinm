@@ -3,7 +3,7 @@
 <div align="center">
 
 💻 Desenvolvedor Web Full Stack  
-🎓 Estudante SENAI • Node.js • APIs REST • MySQL  
+🎓 Estudante SENAI • Node.js • APIs REST • MySQL • PHP 
 🚀 Em busca da primeira oportunidade na área de tecnologia
 
 <br>
